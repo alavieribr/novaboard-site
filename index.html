@@ -19,7 +19,7 @@
 <meta name="twitter:description" content="Elevamos empresas e líderes a estágios mais maduros.">
 <meta name="twitter:image" content="https://novaboard.com.br/imagens/og-novaboard.png"><link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
 <style>
 :root{--navy:#0B1E3D;--royal:#1E5099;--saffron:#F58220;--ink:#0B1E3D;--muted:#5b6b80;--line:#e3e8ef;--soft:#f5f7fa}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -193,6 +193,86 @@ footer a:hover{color:#fff}
 .book p{margin-top:14px;color:#33425a;font-size:16px}
 .book .actions{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
 .quote{margin-top:22px;font-size:15px;font-style:italic;color:var(--muted)}
+
+/* ===== CAMADA 2026-12: modernização editorial ===== */
+:root{--serif:'Source Serif 4',Georgia,'Times New Roman',serif;--r:8px}
+h1,h2,.sec-head h2,.bio .txt h2,.book h2,.pal-hero h2{font-family:var(--serif);font-weight:600;letter-spacing:-.01em}
+.hero h1{font-weight:600;font-size:clamp(34px,5.2vw,62px);line-height:1.08;max-width:820px}
+.sec-head h2{font-size:clamp(28px,3.4vw,42px);line-height:1.15}
+.eyebrow{display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--saffron);flex:0 0 22px}
+.rule{display:none}
+section.s{padding:104px 0}
+.sec-head{margin-bottom:54px}
+.btn{border-radius:var(--r)}
+header{transition:box-shadow .2s}
+header .nav{transition:height .25s}
+header .logo-img{transition:height .25s}
+header.scrolled{box-shadow:0 6px 24px rgba(11,30,61,.08)}
+header.scrolled .nav{height:72px}
+header.scrolled .brand .logo-img{height:56px}
+.menu a{position:relative}
+.menu a:not(.cta).active::after{content:"";position:absolute;left:13px;right:13px;bottom:3px;height:2px;background:var(--saffron)}
+.hero{min-height:640px}
+.trust b{font-family:var(--serif);font-weight:600;font-size:30px}
+/* cartões e blocos: linhas finas, menos sombra */
+.frente,.step,.box,.mod,.card,.door,.reg{border-radius:var(--r);box-shadow:none}
+.frente{border-top:3px solid var(--navy)}
+.step{border:0;border-top:1px solid var(--line);border-radius:0;padding:24px 4px 8px;background:transparent}
+.step .num{font-family:var(--serif);font-size:30px;font-weight:600;letter-spacing:0;color:var(--saffron)}
+.card{border-radius:var(--r);padding:26px;border-top:3px solid var(--line);transition:border-color .2s,box-shadow .2s,transform .2s}
+.card:hover{border-top-color:var(--saffron)}
+.card h4{font-family:var(--serif);font-size:19px;font-weight:600;line-height:1.3}
+.badge{border-radius:4px}
+.badge.k{background:transparent;color:var(--muted);border:1px solid var(--line)}
+.repo-count{font-size:13px;color:var(--muted);margin:-6px 0 22px}
+/* IDEIAS RECENTES (home) */
+.recent{background:#fff;padding:72px 0 30px}
+.recent-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:30px}
+.recent-head h2{font-size:clamp(26px,3vw,36px);margin-top:10px}
+.recent-list{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.recent-item{border-top:2px solid var(--navy);padding-top:18px;display:flex;flex-direction:column;gap:10px}
+.recent-item .n{font-family:var(--serif);font-size:34px;font-weight:600;color:var(--saffron);line-height:1}
+.recent-item .m{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--royal)}
+.recent-item h3{font-family:var(--serif);font-size:18px;font-weight:600;line-height:1.3}
+.recent-item a.go{margin-top:auto;font-size:13px;font-weight:700;color:var(--navy)}
+.recent-item a.go:hover,.textlink:hover{color:var(--saffron)}
+.textlink{font-size:14px;font-weight:700;color:var(--royal);cursor:pointer;white-space:nowrap}
+/* VITRINE DE PALESTRAS */
+.talks{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.talk{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;cursor:pointer;transition:box-shadow .2s,transform .2s}
+.talk:hover{box-shadow:0 18px 40px rgba(11,30,61,.12);transform:translateY(-3px)}
+.talk .ph{aspect-ratio:16/9;background-color:var(--navy);background-size:cover;background-position:center}
+.talk .bd{padding:28px;display:flex;flex-direction:column;gap:12px;flex:1}
+.talk .tg{font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--royal)}
+.talk h3{font-family:var(--serif);font-size:26px;font-weight:600}
+.talk p{color:var(--muted);font-size:15px}
+.talk .go{margin-top:auto;font-weight:700;font-size:14px;color:var(--navy);display:flex;align-items:center;gap:8px}
+.talk:hover .go{color:var(--saffron)}
+.pal-crumb{font-size:13px;color:#aebbce;margin-bottom:22px;cursor:pointer;display:inline-block}
+.pal-crumb:hover{color:#fff}
+.pal-video.wide{max-width:100%;aspect-ratio:16/9;border-radius:12px}
+.video-band{background:var(--navy);padding:0 0 84px}
+.video-band .pal-video{max-width:980px}
+.aforismo{background:var(--navy);color:#fff;padding:96px 0;text-align:center}
+.aforismo p{font-family:var(--serif);font-size:clamp(26px,3.4vw,42px);font-weight:600;line-height:1.25;max-width:900px;margin:0 auto}
+.aforismo span{display:block;margin-top:18px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--saffron);font-weight:700}
+.tools{display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.tool{border-top:2px solid var(--saffron);padding-top:16px}
+.tool b{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--royal);margin-bottom:8px}
+.tool span{font-family:var(--serif);font-size:18px;font-weight:600;color:var(--navy);line-height:1.3}
+.commit{margin-top:44px;padding:28px 32px;background:var(--soft);border-left:4px solid var(--saffron);border-radius:0 var(--r) var(--r) 0;font-size:17px;color:var(--navy)}
+.commit b{font-family:var(--serif);font-size:22px;font-weight:600;display:block;margin-bottom:4px}
+/* RODAPÉ */
+footer{padding:64px 0 34px}
+.fcols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px}
+.fcols h5{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#fff;margin-bottom:14px}
+.fcols a{display:block;padding:4px 0;cursor:pointer}
+.fcols .fbrand{font-family:var(--serif);font-size:22px;color:#fff;margin-bottom:10px}
+.fbottom{margin-top:44px;padding-top:20px;border-top:1px solid #1b2c45;font-size:12px;color:#5c6b80}
+@media(max-width:980px){.recent-list{grid-template-columns:1fr 1fr}.tools{grid-template-columns:1fr 1fr}.fcols{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){.talks{grid-template-columns:1fr}header.scrolled .nav{height:72px}.menu.open{top:100%}}
+@media(max-width:560px){.recent-list,.tools,.fcols{grid-template-columns:1fr}.hero{min-height:560px}section.s{padding:76px 0}}
 /* RESP */
 @media(max-width:860px){
 .menu{display:none}.burger{display:block}
@@ -216,7 +296,7 @@ footer a:hover{color:#fff}
       <a data-view="inicio" class="active">Início</a>
       <a data-view="sobre">Sobre</a>
       <a data-view="mentoria">Mentoria</a>
-      <a data-view="palestra">Palestra</a>
+      <a data-view="palestra">Palestras</a>
       <a data-view="conhecimento">Conhecimento</a>
       <a data-view="regulatorio">Regulatório</a>
       <a class="cta" data-view="contato">Fale conosco</a>
@@ -237,13 +317,26 @@ footer a:hover{color:#fff}
           <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg>
         </a>
         <a class="btn ghost" data-view="conhecimento">Acesso ao conhecimento</a>
-        <a class="btn ghost" data-view="palestra">Palestra</a>
+        <a class="btn ghost" data-view="palestra">Palestras</a>
       </div>
       <div class="trust">
         <div><b>2012</b>Fundação</div>
-        <div><b>35+</b>anos de experiência</div>
+        <div><b>30+</b>anos de experiência</div>
         <div><b>Conselhos</b>consultivos e de administração</div>
       </div>
+    </div>
+  </section>
+
+  <section class="recent">
+    <div class="wrap">
+      <div class="recent-head">
+        <div>
+          <div class="eyebrow">Ideias recentes</div>
+          <h2>O que estamos discutindo com conselhos e executivos</h2>
+        </div>
+        <a class="textlink" data-view="conhecimento">Ver todas as publicações &rarr;</a>
+      </div>
+      <div class="recent-list" id="recent"></div>
     </div>
   </section>
 
@@ -397,7 +490,7 @@ footer a:hover{color:#fff}
       <div class="sec-head">
         <div class="eyebrow">Conhecimento</div>
         <h2>Repositório CONSELHOS de VALOR</h2>
-        <p>Artigos e newsletters publicados por Arthur Lavieri e pela NOVABOARD. Filtre por tema, busque ou ordene.</p>
+        <p>Newsletters, artigos e publicações da NOVABOARD no LinkedIn. Filtre por tema, busque ou ordene.</p>
         <div class="rule"></div>
       </div>
       <div class="covers">
@@ -421,6 +514,7 @@ footer a:hover{color:#fff}
           <option value="asc">Mais antigos</option>
         </select>
       </div>
+      <p class="repo-count" id="repo-count"></p>
       <div class="cards" id="cards"></div>
     </div>
   </section>
@@ -505,11 +599,56 @@ footer a:hover{color:#fff}
   </section>
 </main>
 
-<!-- PALESTRA -->
+<!-- PALESTRAS (vitrine) -->
 <main class="view" id="view-palestra">
+  <section class="pal-hero">
+    <div class="wrap">
+      <div class="eyebrow">Palestras</div>
+      <h2 style="max-width:860px">Conteúdo de quem esteve na cadeira, com ferramenta para segunda-feira.</h2>
+      <p class="lead">Casos reais, linguagem direta e formatos sempre customizados para o desafio e o público de cada empresa.</p>
+      <div class="pal-stats">
+        <div><b>30+</b>anos de carreira</div>
+        <div><b>17</b>anos como CEO</div>
+        <div><b>3</b>países de atuação</div>
+        <div><b>Desde 2012</b>em conselhos</div>
+      </div>
+    </div>
+  </section>
+  <section class="s">
+    <div class="wrap">
+      <div class="talks">
+        <div class="talk" data-view="palestra-jornada">
+          <div class="ph" style="background-image:url('imagens/palestra-poster.jpg');background-position:center 22%"></div>
+          <div class="bd">
+            <div class="tg">Liderança executiva</div>
+            <h3>A Jornada do CEO</h3>
+            <p>Sua empresa investe em formação de líderes. Eles assistem. E na segunda-feira, nada mudou. Liderança executiva na prática, para quem já está na arena.</p>
+            <div class="go">Conhecer a palestra <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg></div>
+          </div>
+        </div>
+        <div class="talk" data-view="palestra-cultura">
+          <div class="ph" style="background-image:url('imagens/palestra-cultura-poster.jpg')"></div>
+          <div class="bd">
+            <div class="tg">Cultura &amp; gestão</div>
+            <h3>Cultura &amp; Gestão</h3>
+            <p>Você trabalha na sua empresa, ou para ela? Como pensa quem decide, em seis movimentos, cada um com uma ferramenta.</p>
+            <div class="go">Conhecer a palestra <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg></div>
+          </div>
+        </div>
+      </div>
+      <div style="margin-top:44px;display:flex;gap:12px;flex-wrap:wrap">
+        <a class="btn primary" data-view="contato" data-assunto="Palestras &amp; Treinamentos">Solicitar proposta <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- PALESTRA: A JORNADA DO CEO -->
+<main class="view" id="view-palestra-jornada">
   <section class="pal-hero">
     <div class="wrap pal-grid">
       <div>
+        <a class="pal-crumb" data-view="palestra">&larr; Todas as palestras</a>
         <div class="eyebrow">Palestra · A Jornada do CEO</div>
         <h2>Sua empresa investe em formação de líderes. Eles assistem. E na segunda-feira, nada mudou.</h2>
         <div class="sub">Liderança executiva na prática, para quem já está na arena.</div>
@@ -521,7 +660,7 @@ footer a:hover{color:#fff}
           <a class="btn ghost" href="#livro" data-scroll="pal-livro">Conhecer o livro</a>
         </div>
         <div class="pal-stats">
-          <div><b>35</b>anos de carreira</div>
+          <div><b>30+</b>anos de carreira</div>
           <div><b>17</b>anos como CEO</div>
           <div><b>3</b>países de atuação</div>
           <div><b>Desde 2012</b>em conselhos</div>
@@ -578,6 +717,7 @@ footer a:hover{color:#fff}
       <div class="two">
         <div class="box">
           <h3>Formatos</h3>
+          <p style="font-size:14px;color:var(--muted);margin:-4px 0 6px">Todos os formatos são customizados para o desafio e o público da empresa. Referências:</p>
           <div class="fmt"><b>Keynote de abertura ou encerramento · 45 a 60 min</b><span>Panorama provocativo para lançar ou fechar convenções e kickoffs de liderança.</span></div>
           <div class="fmt"><b>Palestra executiva · 60 a 90 min</b><span>Aprofundamento temático com casos reais, adaptado ao contexto da empresa contratante.</span></div>
           <h3 style="margin-top:22px">A quem se destina</h3>
@@ -621,6 +761,109 @@ footer a:hover{color:#fff}
   </section>
 </main>
 
+<!-- PALESTRA: CULTURA & GESTÃO -->
+<main class="view" id="view-palestra-cultura">
+  <section class="pal-hero" style="padding-bottom:56px">
+    <div class="wrap">
+      <a class="pal-crumb" data-view="palestra">&larr; Todas as palestras</a>
+      <div class="eyebrow">Palestra · Cultura &amp; Gestão</div>
+      <h2 style="max-width:860px">Você trabalha na sua empresa, ou para ela?</h2>
+      <div class="sub">Como pensa quem decide.</div>
+      <p class="lead" style="max-width:720px">Estratégia, vendas e finanças dizem o que fazer. Gente e rotina decidem se vai ser feito quando o dono não está olhando. A pergunta-guia é uma só: o que um alto executivo faria aqui, e como isso cabe na sua empresa?</p>
+      <div class="actions">
+        <a class="btn primary" data-view="contato" data-assunto="Palestras &amp; Treinamentos">Solicitar proposta <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="13 6 19 12 13 18"/></svg></a>
+        <a class="btn ghost" data-view="palestra-jornada" data-scroll-after="pal-livro">Conhecer o livro</a>
+      </div>
+      <div class="pal-stats">
+        <div><b>6</b>movimentos</div>
+        <div><b>5</b>ferramentas</div>
+        <div><b>1</b>compromisso para segunda-feira</div>
+        <div><b>30+</b>anos de carreira</div>
+      </div>
+    </div>
+  </section>
+  <section class="video-band">
+    <div class="wrap">
+      <div class="pal-video wide">
+        <video controls playsinline preload="metadata" poster="imagens/palestra-cultura-poster.jpg" aria-label="Vídeo da palestra Cultura e Gestão, com Arthur Lavieri">
+          <source src="videos/palestra-cultura-e-gestao.mp4" type="video/mp4">
+          Seu navegador não reproduz vídeo. <a href="videos/palestra-cultura-e-gestao.mp4">Baixe o vídeo</a>.
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <section class="s">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Seis movimentos</div>
+        <h2>Nenhum conceito sai da sala sem ferramenta.</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="num">01</div><h4>Ler a cultura</h4><p>Cultura é o que se repete, não o que está pendurado na parede.</p></div>
+        <div class="step"><div class="num">02</div><h4>Gente: contratar, gerir e desligar</h4><p>Contratar devagar, pelo caráter. Gerir com régua clara, igual para todos. Desligar com velocidade e humanidade.</p></div>
+        <div class="step"><div class="num">03</div><h4>A semana do dono</h4><p>Se a empresa para quando você para, você não tem uma empresa. Tem um emprego.</p></div>
+        <div class="step"><div class="num">04</div><h4>Conversas difíceis</h4><p>Na prática, em trios: dono, funcionário e observador. A conversa que você adia não some. Ela cresce.</p></div>
+        <div class="step"><div class="num">05</div><h4>Crescer de olhos abertos</h4><p>Caixa não é lucro. Vender não é ganhar.</p></div>
+        <div class="step"><div class="num">06</div><h4>Decidir</h4><p>Primeiro o dado. Depois a opinião. Por último, a vontade.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="s alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">O que a sua equipe leva</div>
+        <h2>Ferramentas para usar na semana seguinte.</h2>
+      </div>
+      <div class="tools">
+        <div class="tool"><b>Ferramenta 1</b><span>Seis perguntas para ler a cultura</span></div>
+        <div class="tool"><b>Ferramenta 2</b><span>Contratação em cinco passos</span></div>
+        <div class="tool"><b>Ferramenta 3</b><span>Roteiro de feedback</span></div>
+        <div class="tool"><b>Ferramenta 4</b><span>Três números críticos para cada nível de maturidade</span></div>
+        <div class="tool"><b>Ferramenta 5</b><span>Cinco perguntas antes de uma decisão difícil</span></div>
+      </div>
+      <div class="commit"><b>Um compromisso para segunda-feira.</b>Um só. Escrito. Assinado.</div>
+    </div>
+  </section>
+
+  <section class="aforismo">
+    <div class="wrap">
+      <p>O que você tolera hoje vira a cultura da sua empresa amanhã.</p>
+      <span>Cultura &amp; Gestão</span>
+    </div>
+  </section>
+
+  <section class="s">
+    <div class="wrap">
+      <div class="two">
+        <div class="box">
+          <h3>Formato</h3>
+          <div class="fmt"><b>Sob medida</b><span>Todos os formatos são customizados: duração, profundidade e dinâmicas são definidas com a empresa, a partir do desafio que ela quer resolver.</span></div>
+          <div class="fmt"><b>Prática, não só exposição</b><span>Dinâmica de conversas difíceis em trios e ferramentas aplicadas durante a própria sessão.</span></div>
+          <h3 style="margin-top:22px">A quem se destina</h3>
+          <ul class="checks">
+            <li>Líderes</li>
+            <li>Gestores</li>
+            <li>Empresários</li>
+            <li>Empreendedores</li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Base da palestra</h3>
+          <ul class="checks">
+            <li>30+ anos de carreira em empresas</li>
+            <li>17 anos como CEO, no Brasil, nos Estados Unidos e na Alemanha</li>
+            <li>Casos do livro A Jornada do CEO</li>
+            <li>Leitura de quem decide em conselhos desde 2012</li>
+          </ul>
+          <a class="btn primary" style="margin-top:22px" data-view="contato" data-assunto="Palestras &amp; Treinamentos">Levar a palestra à minha empresa</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
 <!-- CONTATO -->
 <section class="contato" id="view-contato-anchor">
   <div class="wrap">
@@ -653,14 +896,33 @@ footer a:hover{color:#fff}
 </section>
 
 <footer>
-  <div class="wrap row">
-    <div>NOVABOARD Consultoria — Governança, Estratégia e Mentoria Executiva</div>
-    <div>
-      <a href="https://www.linkedin.com/company/novaboard/" target="_blank" rel="noopener">LinkedIn</a> &nbsp;·&nbsp;
-      <a href="https://www.linkedin.com/newsletters/conselhos-de-valor-7391927686228639744/" target="_blank" rel="noopener">Newsletter</a>
+  <div class="wrap">
+    <div class="fcols">
+      <div>
+        <div class="fbrand">NOVABOARD</div>
+        <div>Governança, estratégia e mentoria executiva. Elevamos empresas e líderes a estágios mais maduros.</div>
+      </div>
+      <div>
+        <h5>Consultoria</h5>
+        <a data-view="inicio">Governança &amp; Conselhos</a>
+        <a data-view="planejamento">Planejamento Estratégico</a>
+        <a data-view="palestra">Palestras</a>
+      </div>
+      <div>
+        <h5>Mentoria e conhecimento</h5>
+        <a data-view="mentoria">Mentoria Executiva</a>
+        <a data-view="conhecimento">Conselhos de Valor</a>
+        <a data-view="regulatorio">Referências regulatórias</a>
+      </div>
+      <div>
+        <h5>Contato</h5>
+        <a data-view="contato">Fale conosco</a>
+        <a href="https://www.linkedin.com/company/novaboard/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.linkedin.com/newsletters/conselhos-de-valor-7391927686228639744/" target="_blank" rel="noopener">Newsletter</a>
+      </div>
     </div>
+    <div class="fbottom">&copy; 2026 NOVABOARD Consultoria. Todos os direitos reservados.</div>
   </div>
-  <div class="wrap" style="margin-top:14px;font-size:12px;color:#5c6b80">&copy; 2026 NOVABOARD Consultoria. Todos os direitos reservados.</div>
 </footer>
 
 <script>
@@ -669,9 +931,10 @@ var views=document.querySelectorAll('.view'),links=document.querySelectorAll('.m
 function setView(v){
   if(v==='contato'){document.getElementById('view-contato-anchor').scrollIntoView({behavior:'smooth'});return;}
   views.forEach(function(s){s.classList.toggle('on',s.id==='view-'+v);});
+  var top=v.split('-')[0];
   document.querySelectorAll('.view:not(.on) video').forEach(function(x){x.pause();});
   if(history.replaceState)history.replaceState(null,'',v==='inicio'?location.pathname:'#'+v);
-  links.forEach(function(a){a.classList.toggle('active',a.getAttribute('data-view')===v);});
+  links.forEach(function(a){a.classList.toggle('active',a.getAttribute('data-view')===top);});
   window.scrollTo({top:0,behavior:'smooth'});
   document.getElementById('menu').classList.remove('open');
 }
@@ -681,6 +944,8 @@ document.querySelectorAll('[data-view]').forEach(function(el){
     var a=el.getAttribute('data-assunto');
     if(a){var sel=document.querySelector('#nb-contato select[name=assunto]');if(sel)sel.value=a;}
     setView(el.getAttribute('data-view'));
+    var after=el.getAttribute('data-scroll-after');
+    if(after)setTimeout(function(){var t=document.getElementById(after);if(t)t.scrollIntoView({behavior:'smooth'});},420);
   });
 });
 document.querySelectorAll('[data-scroll]').forEach(function(el){
@@ -689,10 +954,31 @@ document.querySelectorAll('[data-scroll]').forEach(function(el){
 /* Link direto: novaboard.com.br/#palestra abre a página da palestra */
 function fromHash(){var h=(location.hash||'').replace('#','');if(h&&document.getElementById('view-'+h))setView(h);}
 window.addEventListener('hashchange',fromHash);fromHash();
+window.addEventListener('scroll',function(){document.querySelector('header').classList.toggle('scrolled',window.scrollY>40);},{passive:true});
 document.getElementById('burger').addEventListener('click',function(){document.getElementById('menu').classList.toggle('open');});
 
 /* ===== Repositório ===== */
 var DATA=[
+{t:"Conselhos de Valor #30 — A dívida de formação: o conselho aprovou o achatamento, a conta chega na sucessão",k:"Newsletter",d:"27/11/2026",iso:"2026-11-27",c:"suc",u:"https://www.linkedin.com/pulse/conselhos-de-valor30-d%C3%ADvida-forma%C3%A7%C3%A3o-o-conselho-aprovou-achatamento-6hwbf",r:"O achatamento de camadas aprovado como eficiência vira conta de sucessão: o dado não fala de geração, fala de estrutura."},
+{t:"Conselhos de Valor #29 — Governança por advertência: quando a marca é compartilhada e a alçada não é",k:"Newsletter",d:"24/11/2026",iso:"2026-11-24",c:"gov",u:"https://www.linkedin.com/pulse/conselhos-de-valor-29-governan%C3%A7a-por-advert%C3%AAncia-quando-marca-3s6of",r:"Acordo de US$ 21,5 milhões com o DOJ (ago/2026) e sanções em seis jurisdições: a falha não é técnica, é de alçada."},
+{t:"Conselhos de Valor, edição especial — Escala contra a maré: o que a venda da Genie e o controle da Mills sinalizam a quem decide no rental",k:"Edição especial",d:"24/11/2026",iso:"2026-11-24",c:"estr",u:"https://www.linkedin.com/pulse/conselhos-de-valor-edi%C3%A7%C3%A3o-especial-escala-contra-mar%C3%A9-o-que-llxrf",r:"Linamar compra a Genie por US$ 1,4 bilhão e a Loxam leva 50,3% da Mills; no Brasil, 95% das plataformas vão ao rental (ANALOC)."},
+{t:"Conselhos de Valor #28 — Autorização não é legitimidade: por que Zero Trust não basta quando o agente executa",k:"Newsletter",d:"17/11/2026",iso:"2026-11-17",c:"ia",u:"https://www.linkedin.com/pulse/conselhos-de-valor-28-autoriza%C3%A7%C3%A3o-n%C3%A3o-%C3%A9-legitimidade-por-que-fliwf",r:"CoSAI/OASIS (abr/2026): credencial válida não basta quando o agente de IA executa; legitimidade depende do contexto."},
+{t:"O capital agora tem passaporte. M&A quando o deal atravessa fronteiras, juros e ideologias",k:"Artigo",d:"16/11/2026",iso:"2026-11-16",c:"estr",u:"https://www.linkedin.com/pulse/artigo-o-capital-agora-tem-passaporte-ma-quando-deal-atravessa-hrqsf",r:"Ibovespa caiu 13,88% em 26/10 e a Selic parou em 13,75%: o preço do deal que chega ao conselho agora tem nacionalidade."},
+{t:"Conselhos de Valor #27 — Private Markets e a Eficiência de Véspera",k:"Newsletter",d:"10/11/2026",iso:"2026-11-10",c:"estr",u:"https://www.linkedin.com/pulse/conselhos-de-valor-27-private-markets-e-efici%C3%AAncia-v%C3%A9spera-z8pof",r:"Nos ativos vendidos desde 2020, 6 p.p. da margem EBITDA surgiram no último ano de posse: é falha de supervisão, não de gestão."},
+{t:"Conversas difíceis no conselho: o problema não é coragem, é calibragem",k:"Artigo",d:"09/11/2026",iso:"2026-11-09",c:"gov",u:"https://www.linkedin.com/pulse/conversas-dif%C3%ADceis-conselho-o-problema-n%C3%A3o-%C3%A9-coragem-calibragem-w4xpf",r:"Na fonte primária (Board Value Index 2025), quem diz que o conselho atrapalha é perto de 15%, não quase metade."},
+{t:"Auditado não é verificado",k:"Artigo",d:"02/11/2026",iso:"2026-11-02",c:"gov",u:"https://www.linkedin.com/pulse/artigo-auditado-n%C3%A3o-%C3%A9-verificado-novaboard-frcmf",r:"Wirecard: 1,9 bilhão de euros inexistentes, cerca de um quarto do balanço, em empresa auditada por uma Big Four."},
+{t:"Independência de cadastro: o teste é feito na eleição, a dependência aparece na pauta",k:"Artigo",d:"28/10/2026",iso:"2026-10-28",c:"gov",u:"https://www.linkedin.com/pulse/artigo-independ%C3%AAncia-de-cadastro-o-teste-%C3%A9-feito-na-elei%C3%A7%C3%A3o-w2ztf",r:"Na disputa pela Vail Resorts, o candidato da Oasis recebe US$ 100 mil por mês: independência em ordem no papel."},
+{t:"Conselhos de Valor #26 — Quando o conselho para de perguntar",k:"Newsletter",d:"26/10/2026",iso:"2026-10-26",c:"suc",u:"https://www.linkedin.com/pulse/conselhos-de-valor-26-quando-o-conselho-para-perguntar-novaboard-kihaf",r:"HBR (set/2026): conselhos deixam de reagir a desempenho fraco depois do sexto ano de mandato do CEO."},
+{t:"Governança de IA declarada não é governança aplicada: o controle mora no processo, não no modelo",k:"Artigo",d:"21/10/2026",iso:"2026-10-21",c:"ia",u:"https://www.linkedin.com/pulse/artigo-governan%C3%A7a-de-ia-declarada-n%C3%A3o-%C3%A9-aplicada-o-controle-mnaif",r:"IBM/Censuswide, 3.221 executivos: 98% deram ao conselho o risco de IA; só 40% mudaram a política após incidente."},
+{t:"Conselhos de Valor #25 — Conselho aloca capital. Quem aloca atenção?",k:"Newsletter",d:"19/10/2026",iso:"2026-10-19",c:"estr",u:"https://www.linkedin.com/pulse/conselhos-de-valor25-conselho-aloca-capital-quem-aten%C3%A7%C3%A3o-7ev3f",r:"Carga cognitiva como recurso que nenhum painel mede, a partir de cinco estudos da HBR e da McKinsey (The Shift, ago/2026)."},
+{t:"Assinar não é verificar: a IA chegou ao compliance antes do controle",k:"Artigo",d:"16/10/2026",iso:"2026-10-16",c:"ia",u:"https://www.linkedin.com/pulse/artigo-assinar-n%C3%A3o-%C3%A9-verificar-ia-chegou-ao-compliance-antes-uylsf",r:"Enhesa, 273 líderes de compliance: só 1% não usa IA e 76% já a operam na função inteira ou de forma autônoma."},
+{t:"A alçada de evidência",k:"Artigo",d:"13/10/2026",iso:"2026-10-13",c:"ia",u:"https://www.linkedin.com/pulse/artigo-em-conselhos-de-valor-al%C3%A7ada-evid%C3%AAncia-novaboard-inj7f",r:"Dois artigos da HBR (jun e jul/2026) lidos juntos: ambição com IA sem prova é aposta feita com dinheiro alheio."},
+{t:"Reflexões 2026 e as cadeiras sem reposição",k:"Artigo",d:"06/10/2026",iso:"2026-10-06",c:"gov",u:"https://www.linkedin.com/pulse/artigo-reflex%C3%B5es-2026-e-cadeiras-sem-reposi%C3%A7%C3%A3o-novaboard-tvicf",r:"S&P 500: 364 novos conselheiros independentes em 2026 contra 418 saídas em 2025, menor volume desde 2016 (Spencer Stuart)."},
+{t:"Conselhos de Valor #24 — O engajamento com acionistas virou função permanente do conselho",k:"Newsletter",d:"28/09/2026",iso:"2026-09-28",c:"gov",u:"https://www.linkedin.com/pulse/conselhos-de-valor-24-o-engajamento-com-acionistas-virou-fun%C3%A7%C3%A3o-lkipf",r:"Memorando da PwC no Harvard Law School Forum (jul/2026): o voto dos grandes gestores se fragmentou e o engajamento deixou de ser sazonal."},
+{t:"O CONSELHEIRO 720: lançamento do conceito",k:"Post",d:"28/09/2026",iso:"2026-09-28",c:"gov",u:"https://www.linkedin.com/posts/conselheiro720-governanaexacorporativa-conselhodeadministraaexaeto-share-7510378965698752512-Zqzr/",r:"Conceito autoral NOVABOARD: Impacto = Competência × Leitura de Contexto × Legitimidade × Timing."},
+{t:"Conselhos de Valor #23 — IA corre, governança anda",k:"Newsletter",d:"21/09/2026",iso:"2026-09-21",c:"ia",u:"https://www.linkedin.com/pulse/conselhos-de-valor-23-ia-corre-governan%C3%A7a-anda-novaboard-xx4qf",r:"SANS 2026: 78% adotaram IA na segurança corporativa, mas só 24% têm o conselho no comando."},
+{t:"Zero Trust para IA: o que significa para conselhos",k:"Artigo",d:"14/09/2026",iso:"2026-09-14",c:"ia",u:"https://www.linkedin.com/pulse/artigo-zero-trust-para-ia-o-que-significa-conselhos-novaboard-jx0lf",r:"Nunca confie, sempre verifique: o método que transforma a Governança 5.0 em prática, com caso do Guia de IA do IBGC."},
+{t:"IA nos conselhos brasileiros: o risco não é ficar de fora. É fingir que já entrou.",k:"Artigo",d:"09/09/2026",iso:"2026-09-09",c:"ia",u:"https://www.linkedin.com/pulse/artigo-ia-nos-conselhos-brasileiros-o-risco-n%C3%A3o-%C3%A9-ficar-de-edqcf",r:"A IA generativa já passa de US$ 175 bilhões em receita anualizada: a vantagem é reinventar o modelo operacional, não adotar primeiro."},
 {t:"Conselhos de Valor #22 — IA + Humanos = Time?",k:"Newsletter",d:"02/09/2026",iso:"2026-09-02",c:"ia",u:"https://www.linkedin.com/pulse/conselhos-de-valor-22-ia-humanos-time-novaboard-ix7ff",r:"99% das empresas veem agentes de IA como centrais, mas 74% seguem em estágio inicial e 57% não têm orçamento dedicado."},
 {t:"Governança é o maior risco do ESG",k:"Artigo",d:"26/08/2026",iso:"2026-08-26",c:"gov",u:"https://www.linkedin.com/pulse/artigo-governan%C3%A7a-%C3%A9-o-maior-risco-do-esg-novaboard-i47mf",r:"Oxford-GlobeScan 2026: governança vira o maior risco reputacional para 45% dos líderes, contra 29% em 2024."},
 {t:"Paridade analítica: o que sobra da estratégia quando o diagnóstico fica de graça",k:"Artigo",d:"20/08/2026",iso:"2026-08-20",c:"estr",u:"https://www.linkedin.com/pulse/artigo-paridade-anal%C3%ADtica-o-que-sobra-da-estrat%C3%A9gia-quando-llrbf",r:"Se todos chegam ao mesmo diagnóstico ao mesmo tempo, análise deixa de ser vantagem e vira custo de entrada."},
@@ -747,6 +1033,7 @@ function render(){
   });
   list.sort(function(a,b){return state.sort==="desc"?(a.iso<b.iso?1:-1):(a.iso>b.iso?1:-1);});
   var el=document.getElementById('cards');
+  var rc=document.getElementById('repo-count');if(rc)rc.textContent=list.length+' de '+DATA.length+' publicações';
   if(!list.length){el.innerHTML='<div class="empty">Nenhuma publicação encontrada.</div>';return;}
   el.innerHTML=list.map(function(x){
     return '<div class="card"><div class="meta">'+
@@ -765,6 +1052,18 @@ document.getElementById('filters').addEventListener('click',function(e){
 document.getElementById('search').addEventListener('input',function(e){state.q=e.target.value;render();});
 document.getElementById('sort').addEventListener('change',function(e){state.sort=e.target.value;render();});
 render();
+
+/* ===== Ideias recentes (home): as 4 últimas do repositório ===== */
+(function(){
+  var el=document.getElementById('recent');if(!el)return;
+  var top=DATA.slice().sort(function(a,b){return a.iso<b.iso?1:-1;}).slice(0,4);
+  el.innerHTML=top.map(function(x,i){
+    return '<div class="recent-item"><div class="n">0'+(i+1)+'</div>'+
+      '<div class="m">'+x.k+' · '+x.d+'</div>'+
+      '<h3>'+x.t+'</h3>'+
+      '<a class="go" href="'+x.u+'" target="_blank" rel="noopener">Ler no LinkedIn &rarr;</a></div>';
+  }).join('');
+})();
 
 /* ===== Formulário (FormSubmit via alias — e-mail oculto) ===== */
 (function(){
