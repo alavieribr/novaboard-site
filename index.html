@@ -273,6 +273,36 @@ footer{padding:64px 0 34px}
 @media(max-width:980px){.recent-list{grid-template-columns:1fr 1fr}.tools{grid-template-columns:1fr 1fr}.fcols{grid-template-columns:1fr 1fr}}
 @media(max-width:860px){.talks{grid-template-columns:1fr}header.scrolled .nav{height:72px}.menu.open{top:100%}}
 @media(max-width:560px){.recent-list,.tools,.fcols{grid-template-columns:1fr}.hero{min-height:560px}section.s{padding:76px 0}}
+
+/* ===== REGULATÓRIO 2026-11 ===== */
+.reg-hero{padding:80px 0 64px}
+.chg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.chg{display:flex;flex-direction:column;gap:12px;background:#fff;border:1px solid var(--line);border-top:3px solid var(--navy);border-radius:var(--r);padding:26px;transition:border-color .2s,box-shadow .2s,transform .2s}
+.chg:hover{border-top-color:var(--saffron);box-shadow:0 16px 36px rgba(11,30,61,.10);transform:translateY(-2px)}
+.chg-top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.chg-date{font-family:var(--serif);font-size:22px;font-weight:600;color:var(--saffron)}
+.chg-j{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--royal)}
+.chg h3{font-family:var(--serif);font-size:20px;font-weight:600;line-height:1.28}
+.chg p{font-size:14.5px;color:var(--muted);flex:1}
+.chg-go{font-size:13px;font-weight:700;color:var(--navy)}
+.chg:hover .chg-go{color:var(--saffron)}
+.reg-filters{margin-top:-14px}
+.ref-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ref{display:flex;flex-direction:column;gap:10px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px 22px 20px;transition:border-color .2s,box-shadow .2s}
+.ref:hover{border-color:var(--royal);box-shadow:0 10px 26px rgba(11,30,61,.08)}
+.ref-top{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.ref-type{font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border-radius:4px;background:var(--soft);color:var(--navy);border:1px solid var(--line)}
+.ref-type.t-lei{background:#0B1E3D;color:#fff;border-color:#0B1E3D}
+.ref-type.t-norma{background:#1E5099;color:#fff;border-color:#1E5099}
+.ref-type.t-trami{background:#F58220;color:#0B1E3D;border-color:#F58220}
+.ref-j{font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#8492a6;margin-left:auto}
+.ref h4{font-family:var(--serif);font-size:18px;font-weight:600;line-height:1.3;color:var(--navy)}
+.ref p{font-size:13.5px;color:var(--muted);flex:1}
+.ref .go{font-size:12.5px;font-weight:700;color:var(--royal)}
+.ref:hover .go{color:var(--saffron)}
+.reg-note{margin-top:34px;font-size:13px;color:var(--muted)}
+@media(max-width:980px){.chg-grid,.ref-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.chg-grid,.ref-grid{grid-template-columns:1fr}}
 /* RESP */
 @media(max-width:860px){
 .menu{display:none}.burger{display:block}
@@ -522,53 +552,84 @@ footer{padding:64px 0 34px}
 
 <!-- REGULATORIO -->
 <main class="view" id="view-regulatorio">
+  <section class="pal-hero reg-hero">
+    <div class="wrap">
+      <div class="eyebrow">Referências regulatórias</div>
+      <h2 style="max-width:880px">O mapa regulatório que chega à mesa do conselho.</h2>
+      <p class="lead" style="max-width:720px">Leis, normas, códigos e frameworks que orientam governança, riscos, dados e IA no Brasil e no mundo. Cada referência traz o que é e o que mudou. Curadoria NOVABOARD.</p>
+      <div class="pal-stats">
+        <div><b>6</b>mudanças relevantes em 2026</div>
+        <div><b id="reg-total">27</b>referências oficiais</div>
+        <div><b>5</b>jurisdições</div>
+        <div><b>29/11/2026</b>última revisão</div>
+      </div>
+    </div>
+  </section>
+
   <section class="s">
     <div class="wrap">
       <div class="sec-head">
+        <div class="eyebrow">O que mudou em 2026</div>
+        <h2>Seis movimentos que entram na pauta do conselho.</h2>
+      </div>
+      <div class="chg-grid">
+        <a class="chg" href="https://www.frc.org.uk/library/standards-codes-policy/corporate-governance/uk-corporate-governance-code/" target="_blank" rel="noopener">
+          <div class="chg-top"><span class="chg-date">01/01/2026</span><span class="chg-j">Reino Unido</span></div>
+          <h3>Provisão 29 do UK Code 2024 entra em vigor</h3>
+          <p>O conselho passa a declarar, no relatório anual, a eficácia dos controles relevantes. Os primeiros relatos chegam em 2027.</p>
+          <span class="chg-go">Ler na fonte &rarr;</span>
+        </a>
+        <a class="chg" href="https://www.gov.br/fazenda/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria/perguntas-e-respostas/como-sera-a-transicao-para" target="_blank" rel="noopener">
+          <div class="chg-top"><span class="chg-date">01/01/2026</span><span class="chg-j">Brasil</span></div>
+          <h3>Reforma tributária: começa a transição</h3>
+          <p>2026 é ano de teste, com CBS de 0,9% e IBS de 0,1%. Em 2027, a CBS entra com alíquota cheia e PIS e Cofins são extintos.</p>
+          <span class="chg-go">Ler na fonte &rarr;</span>
+        </a>
+        <a class="chg" href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15352.htm" target="_blank" rel="noopener">
+          <div class="chg-top"><span class="chg-date">25/02/2026</span><span class="chg-j">Brasil</span></div>
+          <h3>ANPD vira agência reguladora</h3>
+          <p>A Lei 15.352/2026 cria a Agência Nacional de Proteção de Dados, com autonomia ampliada e competência também sobre o ECA Digital.</p>
+          <span class="chg-go">Ler na fonte &rarr;</span>
+        </a>
+        <a class="chg" href="https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-altera-resolucao-193-para-revogar-obrigatoriedade-da-divulgacao-de-informacoes-financeiras-relacionadas-a-sustentabilidade" target="_blank" rel="noopener">
+          <div class="chg-top"><span class="chg-date">29/05/2026</span><span class="chg-j">Brasil</span></div>
+          <h3>CVM 244: relatório ISSB deixa de ser obrigatório</h3>
+          <p>O relatório IFRS S1/S2 passa a voluntário. A partir de 2027, a companhia aberta que não arquivar deve justificar a opção ao mercado.</p>
+          <span class="chg-go">Ler na fonte &rarr;</span>
+        </a>
+        <a class="chg" href="https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai" target="_blank" rel="noopener">
+          <div class="chg-top"><span class="chg-date">02/08/2026</span><span class="chg-j">União Europeia</span></div>
+          <h3>AI Act passa a ser aplicável</h3>
+          <p>A maior parte das regras vale desde agosto. Com o AI Omnibus, o alto risco ficou para 02/12/2027 (Anexo III) e 02/08/2028 (Anexo I).</p>
+          <span class="chg-go">Ler na fonte &rarr;</span>
+        </a>
+        <a class="chg" href="https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262" target="_blank" rel="noopener">
+          <div class="chg-top"><span class="chg-date">Em tramitação</span><span class="chg-j">Brasil</span></div>
+          <h3>Marco legal da IA segue parado na Câmara</h3>
+          <p>O PL 2338/2023, aprovado no Senado em 2024, aguarda parecer do relator na comissão especial. Ainda não há data de votação.</p>
+          <span class="chg-go">Acompanhar a tramitação &rarr;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="s alt">
+    <div class="wrap">
+      <div class="sec-head">
         <div class="eyebrow">Referências</div>
-        <h2>Marco regulatório e de boas práticas</h2>
-        <p>Fontes oficiais e institucionais que orientam governança no Brasil e no mundo.</p>
-        <div class="rule"></div>
+        <h2>Fontes oficiais, por jurisdição.</h2>
       </div>
-      <div class="reg-group">
-        <h3>Brasil</h3>
-        <div class="reg-grid">
-          <a class="reg" href="https://www.ibgc.org.br" target="_blank" rel="noopener">IBGC <span>&rarr;</span></a>
-          <a class="reg" href="https://www.gov.br/cvm/pt-br" target="_blank" rel="noopener">CVM <span>&rarr;</span></a>
-          <a class="reg" href="https://www.b3.com.br/pt_br/produtos-e-servicos/solucoes-para-emissores/segmentos-de-listagem/novo-mercado/" target="_blank" rel="noopener">B3 — Novo Mercado <span>&rarr;</span></a>
-          <a class="reg" href="https://www.planalto.gov.br/ccivil_03/leis/l6404consol.htm" target="_blank" rel="noopener">Lei das S.A. <span>&rarr;</span></a>
-          <a class="reg" href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm" target="_blank" rel="noopener">LGPD <span>&rarr;</span></a>
-          <a class="reg" href="https://www.gov.br/anpd/pt-br" target="_blank" rel="noopener">ANPD <span>&rarr;</span></a>
-          <a class="reg" href="https://www.gov.br/receitafederal/pt-br" target="_blank" rel="noopener">Receita Federal <span>&rarr;</span></a>
-        </div>
+      <div class="filters reg-filters" id="reg-filters">
+        <button data-j="all" class="on">Todas</button>
+        <button data-j="br">Brasil</button>
+        <button data-j="us">Estados Unidos</button>
+        <button data-j="uk">Reino Unido</button>
+        <button data-j="eu">União Europeia</button>
+        <button data-j="int">Internacional</button>
       </div>
-      <div class="reg-group">
-        <h3>Estados Unidos</h3>
-        <div class="reg-grid">
-          <a class="reg" href="https://www.sec.gov" target="_blank" rel="noopener">SEC <span>&rarr;</span></a>
-          <a class="reg" href="https://www.nacdonline.org" target="_blank" rel="noopener">NACD <span>&rarr;</span></a>
-          <a class="reg" href="https://corpgov.law.harvard.edu" target="_blank" rel="noopener">Harvard Law Forum <span>&rarr;</span></a>
-          <a class="reg" href="https://www.coso.org" target="_blank" rel="noopener">COSO <span>&rarr;</span></a>
-          <a class="reg" href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener">NIST AI RMF <span>&rarr;</span></a>
-        </div>
-      </div>
-      <div class="reg-group">
-        <h3>Reino Unido</h3>
-        <div class="reg-grid">
-          <a class="reg" href="https://www.frc.org.uk/library/standards-codes-policy/corporate-governance/uk-corporate-governance-code/" target="_blank" rel="noopener">FRC — UK Code <span>&rarr;</span></a>
-          <a class="reg" href="https://www.fca.org.uk" target="_blank" rel="noopener">FCA <span>&rarr;</span></a>
-          <a class="reg" href="https://www.cgi.org.uk" target="_blank" rel="noopener">Chartered Governance Institute <span>&rarr;</span></a>
-          <a class="reg" href="https://www.iod.com" target="_blank" rel="noopener">IoD <span>&rarr;</span></a>
-        </div>
-      </div>
-      <div class="reg-group">
-        <h3>Internacional</h3>
-        <div class="reg-grid">
-          <a class="reg" href="https://www.oecd.org/en/topics/corporate-governance.html" target="_blank" rel="noopener">OECD <span>&rarr;</span></a>
-          <a class="reg" href="https://www.ifrs.org" target="_blank" rel="noopener">IFRS / ISSB <span>&rarr;</span></a>
-          <a class="reg" href="https://www.icgn.org" target="_blank" rel="noopener">ICGN <span>&rarr;</span></a>
-        </div>
-      </div>
+      <p class="repo-count" id="reg-count" style="margin-top:16px"></p>
+      <div class="ref-grid" id="ref-grid"></div>
+      <p class="reg-note">Última revisão: 29/11/2026. As referências têm caráter informativo e não substituem assessoria jurídica. Sugestões e atualizações: <a data-view="contato" style="cursor:pointer;color:var(--royal);font-weight:700">fale conosco</a>.</p>
     </div>
   </section>
 </main>
@@ -1064,6 +1125,56 @@ render();
       '<a class="go" href="'+x.u+'" target="_blank" rel="noopener">Ler no LinkedIn &rarr;</a></div>';
   }).join('');
 })();
+
+
+/* ===== Referências regulatórias ===== */
+var REGS=[
+{j:"br",t:"Lei",n:"Lei das S.A. (Lei 6.404/1976)",d:"Deveres, responsabilidades e competências de administradores e conselheiros.",u:"https://www.planalto.gov.br/ccivil_03/leis/l6404consol.htm"},
+{j:"br",t:"Código",n:"IBGC: Código das Melhores Práticas (6ª edição)",d:"Referência nacional de boas práticas de governança corporativa.",u:"https://conhecimento.ibgc.org.br/Paginas/Publicacao.aspx?PubId=24640"},
+{j:"br",t:"Pesquisa",n:"IBGC e FGVethics: IA nos conselhos (2026)",d:"Em 46,6% dos conselhos que usam IA, não há instância responsável por supervisioná-la.",u:"https://www3.ibgc.org.br/blog/pesquisa-ia-conselhos-2026"},
+{j:"br",t:"Regulador",n:"CVM",d:"Regulador do mercado de capitais brasileiro.",u:"https://www.gov.br/cvm/pt-br"},
+{j:"br",t:"Norma",n:"CVM Resolução 80",d:"Registro e informações periódicas dos emissores, incluindo o informe de governança no modelo pratique ou explique.",u:"https://conteudo.cvm.gov.br/legislacao/resolucoes/resol080.html"},
+{j:"br",t:"Norma",n:"CVM Resoluções 193 e 244",d:"Relatório de sustentabilidade no padrão ISSB: voluntário desde 2026; quem não arquivar justifica ao mercado a partir de 2027.",u:"https://www.gov.br/cvm/pt-br/assuntos/noticias/2026/cvm-altera-resolucao-193-para-revogar-obrigatoriedade-da-divulgacao-de-informacoes-financeiras-relacionadas-a-sustentabilidade"},
+{j:"br",t:"Regulamento",n:"B3: Novo Mercado",d:"Segmento de mais alto padrão de governança da B3. Em 2025, as companhias votaram por manter o regulamento atual.",u:"https://www.b3.com.br/pt_br/produtos-e-servicos/solucoes-para-emissores/segmentos-de-listagem/novo-mercado/"},
+{j:"br",t:"Lei",n:"Lei Anticorrupção (Lei 12.846/2013)",d:"Responsabilização de empresas por atos contra a administração pública; o Decreto 11.129/2022 detalha o programa de integridade.",u:"https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm"},
+{j:"br",t:"Lei",n:"LGPD (Lei 13.709/2018)",d:"Proteção de dados pessoais; alterada em 2026 para criar a Agência Nacional de Proteção de Dados.",u:"https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"},
+{j:"br",t:"Regulador",n:"ANPD: Agência Nacional de Proteção de Dados",d:"Agência reguladora desde a Lei 15.352/2026; fiscaliza a LGPD e o ECA Digital.",u:"https://www.gov.br/anpd/pt-br"},
+{j:"br",t:"Lei",n:"Reforma tributária (LC 214/2025)",d:"Institui IBS, CBS e Imposto Seletivo. CBS cheia em 2027; transição do ICMS e do ISS de 2029 a 2032.",u:"https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"},
+{j:"br",t:"Regulador",n:"Receita Federal",d:"Administração tributária federal e normas de implementação da CBS.",u:"https://www.gov.br/receitafederal/pt-br"},
+{j:"br",t:"Em tramitação",n:"PL 2338/2023: marco legal da IA",d:"Aprovado no Senado em 2024; aguarda parecer do relator na comissão especial da Câmara.",u:"https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262"},
+{j:"us",t:"Regulador",n:"SEC",d:"Regulador do mercado de capitais dos Estados Unidos.",u:"https://www.sec.gov"},
+{j:"us",t:"Instituto",n:"NACD",d:"Associação de conselheiros: pesquisas e práticas de conselho.",u:"https://www.nacdonline.org"},
+{j:"us",t:"Pesquisa",n:"Harvard Law School Forum on Corporate Governance",d:"Fórum de referência em pesquisa e debate sobre governança corporativa.",u:"https://corpgov.law.harvard.edu"},
+{j:"us",t:"Framework",n:"COSO",d:"Controles internos e gestão integrada de riscos (ERM).",u:"https://www.coso.org"},
+{j:"us",t:"Framework",n:"NIST AI RMF",d:"Gestão de riscos de IA; a versão 1.0 está em revisão pelo NIST.",u:"https://www.nist.gov/itl/ai-risk-management-framework"},
+{j:"us",t:"Framework",n:"NIST Cybersecurity Framework 2.0",d:"Gestão de riscos cibernéticos, com a função Governar no centro.",u:"https://www.nist.gov/cyberframework"},
+{j:"uk",t:"Código",n:"FRC: UK Corporate Governance Code 2024",d:"Em vigor desde 2025; Provisão 29, sobre controles relevantes, desde 01/01/2026.",u:"https://www.frc.org.uk/library/standards-codes-policy/corporate-governance/uk-corporate-governance-code/"},
+{j:"uk",t:"Regulador",n:"FCA",d:"Regulador de conduta dos serviços financeiros no Reino Unido.",u:"https://www.fca.org.uk"},
+{j:"uk",t:"Instituto",n:"Chartered Governance Institute",d:"Instituto profissional de governança e secretaria corporativa.",u:"https://www.cgi.org.uk"},
+{j:"uk",t:"Instituto",n:"IoD: Institute of Directors",d:"Instituto de conselheiros e diretores do Reino Unido.",u:"https://www.iod.com"},
+{j:"eu",t:"Regulamento",n:"AI Act",d:"Aplicável desde 02/08/2026; alto risco a partir de 02/12/2027 (Anexo III) e 02/08/2028 (Anexo I).",u:"https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"},
+{j:"int",t:"Princípios",n:"OCDE: governança corporativa",d:"Princípios de Governança Corporativa do G20 e da OCDE, referência para reguladores.",u:"https://www.oecd.org/en/topics/corporate-governance.html"},
+{j:"int",t:"Normas",n:"IFRS Foundation e ISSB",d:"Normas contábeis IFRS e de sustentabilidade IFRS S1 e S2.",u:"https://www.ifrs.org"},
+{j:"int",t:"Instituto",n:"ICGN",d:"Rede global de investidores institucionais em governança.",u:"https://www.icgn.org"}
+];
+var JL={br:"Brasil",us:"Estados Unidos",uk:"Reino Unido",eu:"União Europeia",int:"Internacional"};
+var TC={"Lei":"t-lei","Norma":"t-norma","Em tramitação":"t-trami"};
+var regJ="all";
+function renderRegs(){
+  var g=document.getElementById('ref-grid');if(!g)return;
+  var list=REGS.filter(function(x){return regJ==="all"||x.j===regJ;});
+  g.innerHTML=list.map(function(x){
+    return '<a class="ref" href="'+x.u+'" target="_blank" rel="noopener"><div class="ref-top"><span class="ref-type '+(TC[x.t]||'')+'">'+x.t+'</span><span class="ref-j">'+JL[x.j]+'</span></div><h4>'+x.n+'</h4><p>'+x.d+'</p><span class="go">Acessar a fonte &rarr;</span></a>';
+  }).join('');
+  document.getElementById('reg-count').textContent=list.length+' de '+REGS.length+' referências';
+  document.getElementById('reg-total').textContent=REGS.length;
+}
+document.getElementById('reg-filters').addEventListener('click',function(e){
+  if(e.target.tagName!=='BUTTON')return;
+  document.querySelectorAll('#reg-filters button').forEach(function(b){b.classList.remove('on');});
+  e.target.classList.add('on');regJ=e.target.getAttribute('data-j');renderRegs();
+});
+renderRegs();
 
 /* ===== Formulário (FormSubmit via alias — e-mail oculto) ===== */
 (function(){
